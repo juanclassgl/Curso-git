@@ -1,1 +1,3 @@
 ¨mi primer proyecto con git¨
+Día 2 — 8 de agosto de 2026
+Continuando el curso de Git, GitHub y Git Bash.
