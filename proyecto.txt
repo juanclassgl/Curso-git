@@ -1,1 +1,8 @@
 Este es mi proyecto
+Día 5 del curso de Git.
+
+En este paso estoy trabajando en una rama diferente a main.
+Aprendí a usar git para moverme entre ramas y aprendi el uso 
+para descartar cambios que todavía no han sido guardados.
+
+Ahora voy a guardar este cambio mediante un commit
